@@ -1,9 +1,13 @@
 // Unsigned integer only accept zeros and positive values.
 // Signed integer accepts positive and negative values.
 
+// A scalar type represents a single value. Rust has four primary scalar types: integers, floating-point numbers, Booleans, and characters.
+
+// Compound types can group multiple values into one type. Rust has two primitive compound types: tuples and arrays.
+
 fn main() {
     // 1. Integer
-    let age: u32 = 23;
+    let age: u32 = 24;
     let temperature: i32 = -10;
 
     // 2. Floating Point
@@ -31,7 +35,6 @@ fn main() {
     let mut numbers = vec![10, 20, 30];
 
     numbers.push(40);
-
     
     println!("Age: {age}");
     println!("Temperature: {temperature}");
