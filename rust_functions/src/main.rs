@@ -38,3 +38,17 @@ fn main() {
 
     println!("y = {y}");
 }
+
+/* Quick Summary */
+
+// 1. fn name(param: Type) -> ReturnType { ... } is the format of a function.
+
+// 2. Writing the type of each parameter is mandatory.
+
+// 3. Naming follows snake_case.
+
+// 4. A statement does not return a value; an expression does.
+
+// 5. If you write the last expression without a semicolon, it becomes the return value.
+
+// 6. Adding an extra ; causes a return type mismatch error.
